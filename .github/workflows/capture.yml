@@ -1,10 +1,10 @@
 
 name: Miracle 74 Screenshot
 
-on:
+"on":
   workflow_dispatch:
   schedule:
-    - cron: '0 8 11 12 *'
+    - cron: "0 8 11 12 *"
 
 permissions:
   contents: write
