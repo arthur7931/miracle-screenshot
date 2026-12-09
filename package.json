@@ -1,0 +1,15 @@
+json
+
+json
+
+{
+  "name": "miracle-screenshot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "capture": "node capture.js"
+  },
+  "dependencies": {
+    "playwright": "1.57.0"
+  }
+}
