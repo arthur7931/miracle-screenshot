@@ -5,7 +5,7 @@ const path = require("path");
 const { pages } = require("./pages.json");
 
 // Configuração do monitoramento
-const START = new Date("2026-12-11T05:00:00-03:00");
+const START = new Date("2026-12-10T05:00:00-03:00");
 const COUNT = 11;
 const INTERVAL = 60_000;
 
