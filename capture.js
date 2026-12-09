@@ -4,8 +4,27 @@ const path = require("path");
 
 const { pages } = require("./pages.json");
 
-// Configuração do monitoramento
-const START = new Date("2026-12-10T05:00:00-03:00");
+// Configuração do monitoramentofunction getTomorrowAtFive() {
+  const now = new Date();
+
+  const tomorrow = new Date(
+    now.toLocaleString("en-US", { timeZone: "America/Sao_Paulo" })
+  );
+
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  tomorrow.setHours(5, 0, 0, 0);
+
+  const formatted = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Sao_Paulo",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).format(tomorrow);
+
+  return new Date(`${formatted}T05:00:00-03:00`);
+}
+
+const START = getTomorrowAtFive();
 const COUNT = 11;
 const INTERVAL = 60_000;
 
