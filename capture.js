@@ -4,8 +4,8 @@ const path = require("path");
 
 const { pages } = require("./pages.json");
 
-// Configuração do monitoramentofunction 
-getTomorrowAtFive() {
+// Configuração do monitoramento
+function getTomorrowAtFive() {
   const now = new Date();
 
   const tomorrow = new Date(
