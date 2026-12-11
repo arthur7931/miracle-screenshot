@@ -3,7 +3,7 @@ name: Teste Agendamento
 
 "on":
   schedule:
-    - cron: "17 * * * *"
+    - cron: "24 16 * * *"
   workflow_dispatch:
 
 jobs:
